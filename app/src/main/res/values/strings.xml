@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidOCR</string>
+    <string name="select_pdf">Select PDF</string>
+    <string name="processing">Processing…</string>
+    <string name="page_number">Page %1$d of %2$d</string>
+    <string name="no_pdf_selected">No PDF selected</string>
+    <string name="ocr_complete">OCR Complete</string>
+    <string name="share_text">Share Text</string>
+    <string name="copy_text">Copy Text</string>
+    <string name="error_loading_pdf">Error loading PDF</string>
+    <string name="error_ocr_failed">OCR inference failed</string>
+    <string name="error_low_memory">Low memory - please close other apps</string>
+    <string name="error_unsupported_pdf">Unsupported PDF format</string>
+    <string name="text_extracted">Extracted text will appear here</string>
+    <string name="loading_model">Loading OCR model…</string>
+    <string name="run_ocr">Run OCR</string>
+    <string name="clear">Clear</string>
+</resources>

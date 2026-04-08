@@ -1,0 +1,77 @@
+# Gradle
+.gradle/
+build/
+gradle-wrapper.jar
+
+# Android
+*.apk
+*.aar
+*.aar
+*.so
+*.dex
+*.class
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Proguard
+proguard/
+*.pro
+
+# Log Files
+*.log
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage reports
+coverage/
+
+# NDK
+obj/
+*.o
+*.a
+
+# IntelliJ IDEA
+.idea/
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/
+
+# VS Code
+.vscode/
+
+# Firebase
+google-services.json
+
+# Keystore files
+*.jks
+*.keystore
+
+# Crashlytics
+com_crashlytics_export_strings.xml
+
+# Fabric
+fabric.properties
